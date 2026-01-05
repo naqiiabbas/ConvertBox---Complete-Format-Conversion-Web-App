@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pydub
+Pillow
+pdf2docx
+aiofiles
+moviepy
+openpyxl
+python-docx
+yt-dlp
